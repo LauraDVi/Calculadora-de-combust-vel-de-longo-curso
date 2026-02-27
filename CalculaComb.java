@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class CalculaComb {
     public static void main (String [] args) {
+        //Declaração de variáveis
         Scanner input = new Scanner (System.in);
         double quilometragemTotal = 0;
         double consumoLitros = 0;
@@ -16,6 +17,7 @@ public class CalculaComb {
         System.out.println("Informe o Consumo (em litros): ");
         consumoLitros = input.nextDouble();
 
+        //Operação de cálculo de média
         //Método cash --> conversão de um valor float para int
         mediaConsumo = (int)(quilometragemTotal/consumoLitros);
 
